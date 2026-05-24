@@ -1,0 +1,8 @@
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          956
+- Dir:          D:\multi-agent\oryn-ai-workforce
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 956 /F to stop it.

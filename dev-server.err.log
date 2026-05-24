@@ -1,0 +1,60 @@
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)
+⨯ Error: {"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.usage_events'","message":"Could not find the table 'public.activity_events' in the schema cache"}
+    at ignore-listed frames {
+  digest: '2803704067@E394'
+}
+⨯ Error: {"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.usage_events'","message":"Could not find the table 'public.activity_events' in the schema cache"}
+    at ignore-listed frames {
+  digest: '2803704067@E394'
+}
+⨯ Error: {"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.usage_events'","message":"Could not find the table 'public.activity_events' in the schema cache"}
+    at ignore-listed frames {
+  digest: '2803704067@E394'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ Error: {"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.usage_events'","message":"Could not find the table 'public.activity_events' in the schema cache"}
+    at ignore-listed frames {
+  digest: '2803704067@E394'
+}
+⨯ Error: {"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.usage_events'","message":"Could not find the table 'public.activity_events' in the schema cache"}
+    at ignore-listed frames {
+  digest: '2803704067@E394'
+}
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)
+⨯ Error: {"code":"PGRST204","details":null,"hint":null,"message":"Could not find the 'default_model' column of 'workspaces' in the schema cache"}
+    at ignore-listed frames {
+  digest: '2584700244@E394'
+}
+[browser] Uncaught Error: {code: ..., details: Null, hint: Null, message: ...}
+    at form (<anonymous>)
+    at SettingsPage (src\app\settings\page.tsx:334:11)
+  332 |
+  333 |         <section className="grid grid-cols-1 gap-6 xl:grid-cols-[1fr_0.9fr]">
+> 334 |           <form action={updateWorkspaceSettings} className="glass-card rounded-2xl p-6">
+      |           ^
+  335 |             <div>
+  336 |               <p className="text-label-caps uppercase text-primary">Workspace</p>
+  337 |               <h2 className="mt-2 text-headline-sm font-bold text-on-surface">
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)
+⨯ Error: {"code":"23505","details":"Key (slug)=(workspace-j6vym6z66iyt) already exists.","hint":null,"message":"duplicate key value violates unique constraint \"workspaces_slug_key\""}
+    at ignore-listed frames {
+  digest: '615523843@E394'
+}
+Workspace file indexing failed Error: Setting up fake worker failed: "Cannot find module 'D:\multi-agent\oryn-ai-workforce\.next\dev\server\chunks\pdf.worker.mjs' imported from D:\multi-agent\oryn-ai-workforce\.next\dev\server\chunks\node_modules_pdfjs-dist_legacy_build_pdf_mjs_108wwko._.js".
+    at <unknown> (webpack://pdf.js/src/display/api.js:2278:11)
+  2276 |       .catch(reason => {
+  2277 |         this.#capability.reject(
+> 2278 |           new Error(`Setting up fake worker failed: "${reason.message}".`)
+       |           ^
+  2279 |         );
+  2280 |       });
+  2281 |   }
+[browser] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview (https://delicate-bedbug-1.clerk.accounts.dev/npm/@clerk/clerk-js@6/dist/clerk.browser.js:12:3216)

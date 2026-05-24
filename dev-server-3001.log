@@ -1,0 +1,10 @@
+
+> oryn-ai-workforce@0.1.0 dev
+> next dev --port 3001
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.1.28:3001
+- Environments: .env.local
+✓ Ready in 1466ms
+[?25h
